@@ -16,45 +16,54 @@
     </header>
 
     <main class="main">
-        <section class="card safe warning">
-            <h2 class="card-label">الرصيد الآمن</h2>
-            <p class="safe-amount">83 <span class="currency">د.أ</span></p>
-            <span class="badge warning">انتباه</span>
-            <p class="safe-hint">بعد خصم الاشتراكات الجاية هالشهر</p>
+
+    <section class="card safe warning">
+        <h2 class="card-label">الرصيد الآمن</h2>
+        <p class="safe-amount">83 <span class="currency">د.أ</span></p>
+        <span class="badge warning">انتباه</span>
+        <p class="safe-hint">بعد خصم الاشتراكات الجاية هالشهر</p>
+    </section>
+
+    <div class="accounts">
+        <section class="card account">
+            <h2 class="card-label">كاش</h2>
+            <p class="account-amount">120</p>
         </section>
-
-
-
-
-
-        <div class="accounts">
-            <section class="card account">
-                <h2 class="card-label">كاش</h2>
-                <p class="account-amount">120</p>
-            </section>
-
-            <section class="card account">
-                <h2 class="card-label">فيزا</h2>
-                <p class="account-amount">450</p>
-            </section>
-        </div>
-
-
-
-  <section class="card spend">
-    <div class="spend-head">
-      <h2 class="card-label" id="spend-title">صرفت هالشهر</h2>
-      <span class="spend-percent">74%</span>
+        <section class="card account">
+            <h2 class="card-label">فيزا</h2>
+            <p class="account-amount">450</p>
+        </section>
     </div>
 
-    <meter class="spend-meter" aria-labelledby="spend-title"
-           min="0" max="800" value="590"
-           low="560" high="720" optimum="0">590 من 800</meter>
+    <section class="card spend">
+        <h2 class="card-label" id="spend-title">صرفت هالشهر</h2>
+        <span class="spend-percent">74%</span>
+        <meter class="spend-meter" aria-labelledby="spend-title"
+               min="0" max="800" value="590"
+               low="560" high="720" optimum="0">590 من 800</meter>
+        <p class="spend-detail">590 من 800 د.أ</p>
+    </section>
 
-    <p class="spend-detail">590 من 800 د.أ</p>
-  </section>
+    <section class="card upcoming">
+        <h2 class="card-label">اشتراكات جاية</h2>
+        <a href="subscriptions.html" class="link">عرض الكل</a>
+        <ul class="list">
+            <li class="item">
+                <span class="item-name">Netflix</span>
+                <time class="item-meta" datetime="2026-12-15">15 كانون الأول</time>
+                <span class="item-amount">12</span>
+            </li>
+            <li class="item">
+                <span class="item-name">إنترنت</span>
+                <time class="item-meta" datetime="2026-12-20">20 كانون الأول</time>
+                <span class="item-amount">25</span>
+            </li>
+        </ul>
+    </section>
 
-    </main>
+</main>
+
+<button type="button" class="fab" aria-label="إضافة معاملة">+</button>
     <nav class="nav" aria-label="التنقل الرئيسي">
         <a href="index.html" class="nav-link is-active" aria-current="page">الرئيسية</a>
         <a href="transactions.html" class="nav-link">المعاملات</a>
