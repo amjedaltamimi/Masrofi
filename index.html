@@ -1,28 +1,67 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>مصروفي</title>
-  <link rel="stylesheet" href="css/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مصروفي</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
 
-  <header class="header">
-    <h1 class="logo">مصروفي</h1>
-    <a href="settings.html" class="icon-btn" aria-label="الإعدادات">⚙</a>
-  </header>
+    <header class="header">
+        <h1 class="logo">مصروفي</h1>
+        <a href="settings.html" class="icon-btn" aria-label="الإعدادات">⚙</a>
+    </header>
 
-  <main class="main">
-    <!-- page content goes here -->
-  </main>
+    <main class="main">
+        <section class="card safe warning">
+            <h2 class="card-label">الرصيد الآمن</h2>
+            <p class="safe-amount">83 <span class="currency">د.أ</span></p>
+            <span class="badge warning">انتباه</span>
+            <p class="safe-hint">بعد خصم الاشتراكات الجاية هالشهر</p>
+        </section>
 
-  <nav class="nav" aria-label="التنقل الرئيسي">
-    <a href="index.html" class="nav-link is-active" aria-current="page">الرئيسية</a>
-    <a href="transactions.html" class="nav-link">المعاملات</a>
-    <a href="subscriptions.html" class="nav-link">الاشتراكات</a>
-    <a href="reports.html" class="nav-link">التقارير</a>
-  </nav>
+
+
+
+
+        <div class="accounts">
+            <section class="card account">
+                <h2 class="card-label">كاش</h2>
+                <p class="account-amount">120</p>
+            </section>
+
+            <section class="card account">
+                <h2 class="card-label">فيزا</h2>
+                <p class="account-amount">450</p>
+            </section>
+        </div>
+
+
+
+  <section class="card spend">
+    <div class="spend-head">
+      <h2 class="card-label" id="spend-title">صرفت هالشهر</h2>
+      <span class="spend-percent">74%</span>
+    </div>
+
+    <meter class="spend-meter" aria-labelledby="spend-title"
+           min="0" max="800" value="590"
+           low="560" high="720" optimum="0">590 من 800</meter>
+
+    <p class="spend-detail">590 من 800 د.أ</p>
+  </section>
+
+    </main>
+    <nav class="nav" aria-label="التنقل الرئيسي">
+        <a href="index.html" class="nav-link is-active" aria-current="page">الرئيسية</a>
+        <a href="transactions.html" class="nav-link">المعاملات</a>
+        <a href="subscriptions.html" class="nav-link">الاشتراكات</a>
+        <a href="reports.html" class="nav-link">التقارير</a>
+    </nav>
 
 </body>
+
 </html>
